@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 · 简明指南与访问提示</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #fbfafa;
+            color: #2a2a2a;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.8;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .page-wrap {
+            max-width: 780px;
+            width: 100%;
+            padding: 0 28px 70px;
+        }
+
+        /* hero 横幅 — 杂志感留白大标题 */
+        .hero {
+            padding: 100px 0 50px;
+            border-bottom: 1px solid #e5e3df;
+            margin-bottom: 40px;
+        }
+        .hero h1 {
+            font-size: 3.6rem;
+            font-weight: 350;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            color: #1c1c1c;
+        }
+        .hero .sub {
+            display: block;
+            margin-top: 18px;
+            font-size: 1.1rem;
+            font-weight: 330;
+            color: #626262;
+            letter-spacing: 0.03em;
+        }
+
+        /* 背景说明 — 极窄色块卡片 */
+        .context-card {
+            background: #f1efec;
+            padding: 32px 40px;
+            border-radius: 4px;
+            margin: 30px 0 48px;
+            font-size: 1rem;
+            color: #2e2e2e;
+        }
+        .context-card p {
+            margin-bottom: 0.6rem;
+        }
+        .context-card strong {
+            font-weight: 500;
+            color: #1f1f1f;
+        }
+
+        /* 三段自然介绍 — 每段独立呼吸感 */
+        .essay-section {
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+            margin-bottom: 60px;
+        }
+        .essay-block {
+            padding: 12px 0;
+        }
+        .essay-block h2 {
+            font-size: 1.6rem;
+            font-weight: 380;
+            margin-bottom: 14px;
+            color: #232323;
+            letter-spacing: -0.01em;
+            border-left: 3px solid #b3aea6;
+            padding-left: 24px;
+        }
+        .essay-block p {
+            font-size: 1rem;
+            color: #3d3d3d;
+            margin-bottom: 1.2rem;
+        }
+        .essay-block p:last-child {
+            margin-bottom: 0;
+        }
+        .essay-block .quiet-link {
+            color: #7c2e1f;
+            text-decoration: none;
+            border-bottom: 1px dotted #7c2e1f;
+            padding-bottom: 1px;
+            transition: border-bottom 0.2s, color 0.2s;
+        }
+        .essay-block .quiet-link:hover {
+            border-bottom: 1px solid #7c2e1f;
+            color: #4b1d13;
+        }
+
+        /* 页尾访问提示 — 借用杂志脚注感 */
+        .colophon {
+            margin-top: 30px;
+            padding: 36px 0 20px;
+            border-top: 1px solid #e0ddd8;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: #5a5a5a;
+        }
+        .colophon p {
+            margin: 0;
+        }
+        .colophon .visit-hint {
+            background: #f6f4f1;
+            padding: 22px 30px;
+            border-radius: 4px;
+            margin: 10px 0 6px;
+            font-size: 1.02rem;
+        }
+        .colophon a {
+            color: #7c2e1f;
+            text-decoration: none;
+            font-weight: 400;
+            border-bottom: 1px solid transparent;
+            transition: border 0.2s;
+        }
+        .colophon a:hover {
+            border-bottom: 1px solid #7c2e1f;
+        }
+        .foot-note {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: #7a7670;
+            margin-top: 10px;
+        }
+
+        /* 响应式微调 */
+        @media (max-width: 640px) {
+            .page-wrap {
+                padding: 0 18px 50px;
+            }
+            .hero {
+                padding: 70px 0 35px;
+            }
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            .context-card {
+                padding: 24px 22px;
+            }
+            .essay-block h2 {
+                font-size: 1.35rem;
+                padding-left: 18px;
+            }
+            .colophon .visit-hint {
+                padding: 18px 20px;
+            }
+        }
+        @media (max-width: 440px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrap">
+        <!-- hero 横幅 -->
+        <div class="hero">
+            <h1>爱游戏<span class="sub">简明指南 · 访问提醒</span></h1>
+        </div>
+
+        <!-- 背景说明卡片 -->
+        <div class="context-card">
+            <p><strong>关于这个专题</strong> —— 你喜欢的那款游戏、等更新的故事、新地图里的探索……无论从哪个角度切入，<strong>爱游戏</strong>都是一份持续陪伴的索引。我们保持轻快且克制的语气，只做清晰的背景说明和访问建议，不堆砌夸张许诺。</p>
+        </div>
+
+        <!-- 三段自然介绍 -->
+        <div class="essay-section">
+            <div class="essay-block">
+                <h2>从寻找开始</h2>
+                <p>很多朋友问：想找一个游戏资讯集中、更新还算及时的站点，应该从哪里看？其实没有标准答案，但你可以先试试 <a class="quiet-link" href="https://mweb-i-game.com.cn">爱游戏</a>。它的首页布局比较直观，新游动态、评测摘要和社区讨论都分栏排列，浏览起来不费力。即使你不注册，也能看到大部分内容——适合只是想随便看看、不着急做决定的访客。</p>
+            </div>
+
+            <div class="essay-block">
+                <h2>阅读与判断</h2>
+                <p>每个专题页都保留着作者的署名和发布时间，你可以根据日期判断信息的新旧程度。另外，站内搜索框支持模糊匹配，输入游戏缩写或俗称也能返回结果。建议多留意“热门标签”区域，那里往往聚合了近期讨论度最高的作品。<strong>保持适度判断</strong>，不同玩家的口味差异很大，别人的评价只当作参考坐标就好。</p>
+            </div>
+
+            <div class="essay-block">
+                <h2>遇到问题时</h2>
+                <p>偶尔会出现页面加载稍慢或链接跳转延迟的情况，这通常与本地网络环境有关。你可以尝试刷新或稍后再访问。如果遇到内容显示异常，检查一下浏览器版本或关闭插件再试试——大部分小状况都能这样解决。<a class="quiet-link" href="https://mweb-i-game.com.cn">爱游戏</a> 的底部通常有“常见问题”入口，那里汇总了不少实用解答，值得先翻一翻。</p>
+                <p style="margin-top: 0.8rem; font-size: 0.95rem; color: #6b6b6b;">最后想说的是：任何平台都只是工具，真正的乐趣永远在屏幕前。</p>
+            </div>
+        </div>
+
+        <!-- 页尾访问提示 -->
+        <div class="colophon">
+            <div class="visit-hint">
+                <p>📌 如果你还没看过 <a href="https://mweb-i-game.com.cn">爱游戏</a> 的界面，不妨从首页的导航栏开始熟悉——类别清晰，没有过多弹窗干扰。保持开放心态，慢慢逛就行。</p>
+            </div>
+            <div class="foot-note">
+                <span>杂志专题 · 2025</span>
+                <span>内容仅为方向提示 不构成任何保证</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

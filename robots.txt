@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://van50s.github.io/mweb-i-game-com-cn-2/sitemap.xml
