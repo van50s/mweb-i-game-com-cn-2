@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+  <title>资料索引 · 大发快三</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fafaf9;
+      color: #1e1e1e;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.65;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem 1rem 3rem;
+    }
+
+    .page {
+      max-width: 720px;
+      width: 100%;
+    }
+
+    /* 标题层级 */
+    .site-tag {
+      letter-spacing: 0.02em;
+      font-weight: 350;
+      font-size: 0.8rem;
+      color: #8b8b8b;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid #eae7e4;
+      padding-bottom: 0.8rem;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 380;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.6rem;
+      line-height: 1.2;
+      color: #111;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 2.8rem;
+      border-left: 3px solid #ccc;
+      padding-left: 1rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 380;
+      margin: 2.6rem 0 1rem 0;
+      color: #222;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 400;
+      margin: 1.4rem 0 0.4rem 0;
+      color: #333;
+    }
+
+    /* 卡片——目录感 */
+    .index-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin: 1.2rem 0 0.2rem;
+    }
+
+    .index-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      padding: 0.9rem 0.9rem 0.9rem 1.2rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02), 0 0 0 1px #f0eeec;
+      transition: background 0.2s;
+    }
+
+    .index-item:hover {
+      background: #f7f6f4;
+    }
+
+    .index-marker {
+      font-weight: 350;
+      color: #aaa;
+      font-size: 0.85rem;
+      min-width: 1.8rem;
+    }
+
+    .index-text {
+      flex: 1;
+      font-size: 0.96rem;
+      color: #2a2a2a;
+    }
+
+    .index-text a {
+      color: #1a1a1a;
+      text-decoration: none;
+      border-bottom: 1px solid #d2cfcb;
+      transition: border-color 0.15s;
+    }
+
+    .index-text a:hover {
+      border-color: #7c7a77;
+    }
+
+    /* 段落区 */
+    p {
+      margin: 0.9rem 0;
+      font-size: 0.98rem;
+      color: #2d2d2d;
+    }
+
+    .note-block {
+      background: #f4f3f1;
+      padding: 1.2rem 1.4rem;
+      border-radius: 10px;
+      margin: 1.8rem 0;
+    }
+
+    .note-block p {
+      margin: 0.3rem 0;
+    }
+
+    .info-callout {
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+      padding: 1rem 1.2rem;
+      background: white;
+      border-left: 4px solid #b7b3ac;
+      border-radius: 0 8px 8px 0;
+      margin: 1.6rem 0;
+    }
+
+    .info-callout .emoji-marker {
+      font-size: 1.2rem;
+      line-height: 1.4;
+    }
+
+    .info-callout .callout-text {
+      font-size: 0.96rem;
+      color: #3b3b3b;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e2dfdb;
+      margin: 2.8rem 0 1.8rem;
+    }
+
+    .faq-mini {
+      margin: 1.2rem 0;
+    }
+
+    .faq-q {
+      font-weight: 400;
+      font-size: 0.96rem;
+      margin: 0.6rem 0 0.15rem;
+      color: #1f1f1f;
+    }
+
+    .faq-a {
+      font-size: 0.92rem;
+      color: #5a5a5a;
+      margin-left: 0.6rem;
+    }
+
+    .footer-note {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: #9d9d9d;
+      border-top: 1px solid #eae5e0;
+      padding-top: 1.6rem;
+    }
+
+    a {
+      color: #1e1e1e;
+    }
+
+    /* 响应式微调 */
+    @media (max-width: 480px) {
+      body {
+        padding: 1.2rem 0.9rem 2.5rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      .index-item {
+        padding: 0.7rem 0.7rem 0.7rem 1rem;
+      }
+      .info-callout {
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <div class="site-tag">索引站 · 资料整理</div>
+
+  <h1>信息梳理<br>与资料入口</h1>
+  <div class="subhead">围绕「大发快三」的常见资料线索，按板块陈列</div>
+
+  <!-- 目录感卡片区: 知识库入口布局 -->
+  <div class="index-grid">
+    <div class="index-item">
+      <span class="index-marker">01</span>
+      <span class="index-text"><a href="https://official-dafakuaisan.com">大发快三</a> — 基础信息与背景说明</span>
+    </div>
+    <div class="index-item">
+      <span class="index-marker">02</span>
+      <span class="index-text">规则简述 · 玩法与基本术语</span>
+    </div>
+    <div class="index-item">
+      <span class="index-marker">03</span>
+      <span class="index-text">常见疑问 · 概率与统计视角</span>
+    </div>
+    <div class="index-item">
+      <span class="index-marker">04</span>
+      <span class="index-text">延伸阅读 · 平台工具与参考案例</span>
+    </div>
+  </div>
+
+  <!-- 介绍性段落（从资料整理角度） -->
+  <p>在信息搜集与整理过程中，某一类数字组合游戏常被归入“三数快开”范畴。这里将资料做初步分层，方便查阅者按需索引。若需查找更完整的数据说明或平台介绍，可参考 <a href="https://official-dafakuaisan.com">大发快三</a> 所汇集的内容。</p>
+
+  <h2>资料分区</h2>
+
+  <h3>一、基础概要</h3>
+  <p>包括规则框架、历史沿革、常用术语表。大部分公开资料来自行业概述和用户整理手册。索引链接中，<a href="https://official-dafakuaisan.com">大发快三</a> 提供了相对集中的目录型页面，适合初次接触者建立整体认知。</p>
+
+  <h3>二、概率与回报</h3>
+  <p>不同组合的出现频率、期望回报范围等属于一般性数学讨论。这部分内容不涉及预测，仅作为了解游戏结构的参考。可结合站点内统计图表对照阅读。</p>
+
+  <!-- 提示区 -->
+  <div class="note-block">
+    <p><strong>提示</strong> · 整理过程中的发现：多数资料将“快三”归入高频类数字游戏。无论规则如何变化，始终建议以官方说明或平台公示为准。</p>
+  </div>
+
+  <h2>相关信息</h2>
+  <!-- 信息卡片 / 迷你 callout -->
+  <div class="info-callout">
+    <span class="emoji-marker">📌</span>
+    <span class="callout-text"><strong>相关链接</strong>：<a href="https://official-dafakuaisan.com">大发快三</a> 内包含玩法说明、常见术语及一段背景介绍，适合作为知识索引的第一站。</span>
+  </div>
+
+  <div class="info-callout">
+    <span class="emoji-marker">🧩</span>
+    <span class="callout-text">社区讨论中常出现关于“和值”“组合分布”的归纳表，该类资料可辅助理解但不等同于策略。</span>
+  </div>
+
+  <!-- FAQ 摘要 (克制语气) -->
+  <h2>常见问题摘要</h2>
+  <div class="faq-mini">
+    <div class="faq-q">问：基础规则通常包含哪些要素？</div>
+    <div class="faq-a">一般涉及三个数字的选取与开奖频率，具体数值区间依平台设定而异。</div>
+    <div class="faq-q">问：是否有公开的概率表？</div>
+    <div class="faq-a">部分资料站会列出理论概率组合，可作为一般性参考，但实际数据以实时结果为准。</div>
+    <div class="faq-q">问：哪类资料较适合入门？</div>
+    <div class="faq-a">从规则说明和术语表入手比较稳妥，例如 <a href="https://official-dafakuaisan.com">大发快三</a> 整理的概要页面。</div>
+  </div>
+
+  <hr>
+  <p>本索引页面仅做资料归类展示，不涉及任何引导或投资建议。所有信息请自行核实。内容偏向整理与提示，不构成操作依据。</p>
+
+  <div class="footer-note">
+    <span>资料汇编 · 仅作信息参考</span>
+  </div>
+
+</div>
+</body>
+</html>
