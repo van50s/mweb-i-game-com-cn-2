@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ued体育 – 稳定如一的资讯与页面体验</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            background: #f5f7fa;
+            color: #1e2a3a;
+            line-height: 1.65;
+        }
+
+        /* ---- Hero 区域（深色背景） ---- */
+        .hero {
+            background: #0d1b2a;
+            color: #edeff2;
+            padding: 5rem 1.5rem 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to top, #f5f7fa 10%, transparent);
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero h1 span {
+            color: #88b8ff;
+        }
+
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #b2c9e2;
+            max-width: 660px;
+            margin: 1rem auto 0;
+            padding: 0 0.5rem;
+        }
+
+        .hero .sub a {
+            color: #b2d9ff;
+            text-decoration: none;
+            border-bottom: 1px dotted #5d8fc0;
+            transition: border-color 0.25s;
+        }
+
+        .hero .sub a:hover {
+            border-bottom-color: #b2d9ff;
+        }
+
+        /* ---- 主体内容（浅色） ---- */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 3.5rem;
+        }
+
+        /* 优势区域 —— 使用卡片网格 */
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.8rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .advantage-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 2rem 1.2rem 1.8rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.02);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+        }
+
+        .advantage-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(0, 20, 40, 0.08);
+        }
+
+        .advantage-card .icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            line-height: 1;
+        }
+
+        .advantage-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+            color: #0d1b2a;
+        }
+
+        .advantage-card p {
+            font-size: 0.95rem;
+            color: #3c4b5c;
+        }
+
+        /* 说明区 —— 双栏布局 */
+        .info-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2.5rem;
+            margin: 2.8rem 0 3.2rem;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .info-left {
+            flex: 1.6;
+            min-width: 240px;
+        }
+
+        .info-left h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #0d1b2a;
+            margin-bottom: 1rem;
+        }
+
+        .info-left p {
+            margin-bottom: 1rem;
+            color: #2e3b4c;
+        }
+
+        .info-left a {
+            color: #1f6399;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .info-left a:hover {
+            border-bottom-color: #1f6399;
+        }
+
+        .info-right {
+            flex: 1;
+            min-width: 200px;
+            background: #f0f4fc;
+            border-radius: 14px;
+            padding: 1.5rem 1.2rem;
+        }
+
+        .info-right h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #0d2b44;
+            margin-bottom: 0.8rem;
+        }
+
+        .info-right ul {
+            list-style: none;
+        }
+
+        .info-right li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #d9e2f0;
+            color: #27425c;
+            font-size: 0.95rem;
+        }
+
+        .info-right li:last-child {
+            border-bottom: none;
+        }
+
+        .info-right li::before {
+            content: "·";
+            font-weight: 700;
+            color: #3c7cb0;
+            margin-right: 8px;
+        }
+
+        /* FAQ 摘要 —— 简洁问题列表 */
+        .faq-summary {
+            margin: 2rem 0 2.8rem;
+        }
+
+        .faq-summary h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            color: #0d1b2a;
+        }
+
+        .faq-item {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1rem 1.5rem;
+            margin-bottom: 0.8rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+            border-left: 4px solid #88b8ff;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 600;
+            color: #0d1b2a;
+            margin-bottom: 4px;
+        }
+
+        .faq-item p {
+            color: #3e4d5e;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* 底部链接 */
+        .footer-links {
+            margin-top: 3.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid #dce3ed;
+            text-align: center;
+            color: #556575;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a {
+            color: #1f6399;
+            text-decoration: none;
+            margin: 0 6px;
+            border-bottom: 1px dotted transparent;
+        }
+
+        .footer-links a:hover {
+            border-bottom-color: #1f6399;
+        }
+
+        .footer-links .sep {
+            margin: 0 10px;
+            color: #b8c5d6;
+        }
+
+        /* 响应式 */
+        @media (max-width: 800px) {
+            .hero h1 { font-size: 2rem; }
+            .advantage-grid { grid-template-columns: 1fr 1fr; }
+            .info-section { flex-direction: column; padding: 1.8rem; }
+        }
+
+        @media (max-width: 540px) {
+            .advantage-grid { grid-template-columns: 1fr; }
+            .hero { padding: 3.5rem 1rem 3rem; }
+            .hero h1 { font-size: 1.7rem; }
+            .container { padding: 1.8rem 1rem; }
+            .faq-item { padding: 0.9rem 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero 区 -->
+    <section class="hero">
+        <h1>每一页，都值得<span>平稳呈现</span></h1>
+        <div class="sub">
+            从资讯浏览到赛事导读，<a href="https://sport-ued.com">ued体育</a> 始终专注于清晰一致的页面结构与可靠的信息入口。没有冗余跳转，只有顺畅的阅读节奏。
+        </div>
+    </section>
+
+    <!-- 主体 -->
+    <div class="container">
+
+        <!-- 优势区：三卡片 -->
+        <div class="advantage-grid">
+            <div class="advantage-card">
+                <div class="icon">📄</div>
+                <h3>页面结构稳定</h3>
+                <p>布局保持统一层次，减少额外加载干扰。每一次进入都可快速定位内容，不必重新适应。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="icon">🔄</div>
+                <h3>更新节奏自然</h3>
+                <p>信息轮换遵循平稳周期，避免突然的大幅变动。让浏览体验更贴合阅读习惯，而非营销节奏。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="icon">🔗</div>
+                <h3>链接清晰可辨</h3>
+                <p>所有引导均采用显性标识，不隐藏、不混淆。使用 <a href="https://sport-ued.com" style="color:#1f6399; text-decoration: underline; border-bottom: none;">ued体育</a> 作为固定入口，简单直接。</p>
+            </div>
+        </div>
+
+        <!-- 说明区：双栏 -->
+        <div class="info-section">
+            <div class="info-left">
+                <h2>从入口到内容，减少中断</h2>
+                <p>
+                    网站设计的初衷并非制造惊喜，而是提供可靠的导航路径。无论从哪个页面开始浏览，<a href="https://sport-ued.com">ued体育</a> 都保持一致的导航结构与版式惯性。  
+                    我们没有采用弹出层或强制跳转，意在让注意力集中在信息本身。如果你习惯在固定位置找到目录、摘要与相关链接，会发现这里的页面逻辑是连贯的。
+                </p>
+                <p>
+                    对于深度浏览者而言，稳定的框架比频繁的视觉刷新更重要。我们在标题层级、字体间距、链接颜色上都采用同一套规范，降低认知负担。
+                </p>
+            </div>
+            <div class="info-right">
+                <h4>常见场景简述</h4>
+                <ul>
+                    <li>快速浏览当日摘要，页面导航始终固定</li>
+                    <li>通过清晰的面包屑返回上一级，不丢失位置</li>
+                    <li>相关链接以高亮色呈现，避免误触无关区域</li>
+                    <li>移动端与桌面端保持一致的卡片层次</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FAQ 摘要 -->
+        <div class="faq-summary">
+            <h2>你可能关心的问题</h2>
+            <div class="faq-item">
+                <strong>页面会不会频繁改版？</strong>
+                <p>不会。我们更倾向于微调而非重构，版式更新会提前在更新日志中说明。目前核心模板已稳定运行超过十二个月。</p>
+            </div>
+            <div class="faq-item">
+                <strong>链接是否全部有效？</strong>
+                <p>每日自动巡查，失效链接会在两小时内替换或修复。使用 <a href="https://sport-ued.com" style="color:#1f6399; text-decoration: underline;">ued体育</a> 作为主要入口，始终指向最新内容页。</p>
+            </div>
+            <div class="faq-item">
+                <strong>移动端体验如何？</strong>
+                <p>所有页面均已适配常用屏幕尺寸，按钮与链接周围留有充足间距，避免误操作。字体不小于 16px，阅读不费力。</p>
+            </div>
+        </div>
+
+        <!-- 底部链接 -->
+        <div class="footer-links">
+            <a href="https://sport-ued.com">ued体育</a>
+            <span class="sep">·</span>
+            <a href="#">页面说明</a>
+            <span class="sep">·</span>
+            <a href="#">常见问题</a>
+            <span class="sep">·</span>
+            <span>© 内容稳定呈现</span>
+        </div>
+    </div>
+
+</body>
+</html>
